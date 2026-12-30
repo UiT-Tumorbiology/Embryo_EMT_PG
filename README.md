@@ -1,8 +1,8 @@
 # EMT, proteoglycan core proteins and GAG biosynthetic enzymes
-This repository contains R scripts "Epithelial-mesenchymal transition in embryonic development has a major impact on proteoglycan core proteins expression in adult human tissue".
+This repository contains R scripts "Proteoglycan expression is associated with germ-layer origin and EMT transcription factor expression in adult human tissues".
 
 The scripts document the workflow used to generate the processed analyses, summary tables, and figure panels reported in the manuscript.
-
+## The manuscript is under peer review now, so scripts and descriptions will be updated on a continuous basis. 
 ## Repository structure
 1. Adult tissue expression analyses
   - 1a_Proteoglycan_heatmap_related.R
